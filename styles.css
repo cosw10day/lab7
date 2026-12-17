@@ -473,7 +473,7 @@ h1 {
   }
   
   .decor {
-    background-image: linear-gradient(rgba(0,0,0,0.2),rgba(0,0,0,0.2)),url('../images/san-diego-skyline.jpeg');
+    background-image: linear-gradient(rgba(0,0,0,0.2),rgba(0,0,0,0.2)),url('../san-diego-skyline.jpeg');
     background-size: cover;
     background-position: center;
     width: 100%;
